@@ -1,4 +1,4 @@
-# Neon District
+# GTA District
 
 Автор проекта: **Petr Korytov**.
 

@@ -2,7 +2,7 @@
 
 ## Автор
 
-**Petr Korytov** — автор проекта Neon District.
+**Petr Korytov** — автор проекта GTA District.
 
 ## Ресурсы и технологии
 
